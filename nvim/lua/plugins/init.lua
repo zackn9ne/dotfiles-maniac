@@ -73,6 +73,7 @@ local default_plugins = {
 
   {
     "nvim-treesitter/nvim-treesitter",
+    branch = "master",
     init = function()
       require("core.utils").lazy_load "nvim-treesitter"
     end,
